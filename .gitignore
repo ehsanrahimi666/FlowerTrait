@@ -11,3 +11,6 @@ __pycache__/
 *.pt
 *.tar.gz
 FlowerTrait.Rcheck/
+docs/
+Rplots.pdf
+README.html

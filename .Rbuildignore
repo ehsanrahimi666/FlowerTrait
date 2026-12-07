@@ -15,3 +15,8 @@
 ^Meta$
 __pycache__
 \.pyc$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
+^man/figures$
+^README\.md$

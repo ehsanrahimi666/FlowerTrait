@@ -19,21 +19,23 @@ must be adapted before they are run elsewhere.
   SAM 2.1 base, two CPU cores); `code/merge_runs.py` merges the two parallel runs.
 - `labels.csv`: visual labels of the benchmark photographs and outline ratings (codes in `?ft_validation`),
   assigned from contact sheets (`code/label_sheets.py`, `code/sheet.py`) that show the crop with the outline
-  (background darkened) and the whole photograph; see the AI disclosure statement of the package article.
+  (background darkened) and the whole photograph.
 - `filter_eval.csv`, `filter_preds.csv`: cross-validated evaluation of the photo-filter heads and out-of-fold
   probabilities (`code/train_filter.py`); the heads shipped with the package are in
   `inst/python/flowertrait/data/filter_heads.json`.
 
 ## Reference data
 
-- `reference_spectra.csv`: floral reflectance spectra (300–700 nm, 1 nm, percent) of the validation species
-  from the Floral Reflectance Database (FReD; Arnold et al. 2010, https://doi.org/10.1371/journal.pone.0014287)
-  and five Dryad data sets: Kent Island, Canada (https://doi.org/10.5061/dryad.9p8cz8wtm); serpentine seeps,
-  California (https://doi.org/10.5061/dryad.v41ns1rtq); Namaqualand daisies
-  (https://doi.org/10.5061/dryad.4pn6413); *Erica*, Western Cape (https://doi.org/10.5061/dryad.6djh9w1gz);
-  Australian flowers (https://doi.org/10.5061/dryad.fn2z34v2c). Only the spectra of the validation species are
-  included. Built with `code/build_reference.py`, which also read further data sets that contributed no
-  validation species.
+- `reference_spectra.csv`: floral reflectance spectra of the validation species, interpolated to 300–700 nm in
+  1-nm steps (columns `R300` to `R700`) and kept on the scale of each source: fractions of 1 for FReD and
+  percent for the Dryad data sets (`code/build_reference.py` rescales percent to fractions before computing
+  CIELAB). The spectra come from the Floral Reflectance Database (FReD; Arnold et al. 2010,
+  https://doi.org/10.1371/journal.pone.0014287) and five Dryad data sets: Kent Island, Canada
+  (https://doi.org/10.5061/dryad.9p8cz8wtm); serpentine seeps, California
+  (https://doi.org/10.5061/dryad.v41ns1rtq); Namaqualand daisies (https://doi.org/10.5061/dryad.4pn6413);
+  *Erica*, Western Cape (https://doi.org/10.5061/dryad.6djh9w1gz); Australian flowers
+  (https://doi.org/10.5061/dryad.fn2z34v2c). Only the spectra of the validation species are included. Built
+  with `code/build_reference.py`, which also read further data sets that contributed no validation species.
 - `oxford_results.csv`: automatic outlines compared with the trimaps of the Oxford 17 Category Flower
   Dataset (Nilsback & Zisserman 2006; https://www.robots.ox.ac.uk/~vgg/data/flowers/17/), six photographs per
   class (`code/oxford_bench.py`; the class Cowslip has no trimaps). The photographs and trimaps are not

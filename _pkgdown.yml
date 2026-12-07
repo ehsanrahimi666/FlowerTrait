@@ -1,0 +1,85 @@
+url: https://ehsanrahimi666.github.io/FlowerTrait/
+
+template:
+  bootstrap: 5
+  bslib:
+    primary: "#6A1B7F"
+    link-color: "#6A1B7F"
+    base_font: "Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+    heading_font: "Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+    code_font: "'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace"
+
+home:
+  title: "FlowerTrait: colour, pattern, symmetry and shape traits of flowers from photographs"
+  description: >
+    Finds the main flower in field photographs, outlines it, screens each
+    photograph and returns colour, pattern, symmetry and shape traits with a
+    catalogue of their reliability.
+
+authors:
+  Ehsan Rahimi:
+    href: https://orcid.org/0000-0002-8401-472X
+
+reference:
+- title: Photographs
+  desc: Read photographs from files and folders, or find flowering observations on GBIF and iNaturalist.
+  contents:
+  - ft_read_folder
+  - ft_taxonomy
+  - ft_gbif_photos
+  - ft_inat_photos
+  - ft_download_photos
+  - ft_attribution
+  - ft_example_photos
+- title: Python back end
+  desc: Detection with Grounding DINO, outlines with SAM 2.1, the photo filter and the full trait set.
+  contents:
+  - ft_install
+  - ft_use_backend
+  - ft_process
+  - ft_read_results
+  - ft_results
+  - ft_extended_traits
+  - ft_example_results
+- title: Traits in R
+  desc: Core colour, pattern, symmetry and shape traits computed without Python.
+  contents:
+  - ft_read_image
+  - ft_read_mask
+  - ft_rgb_to_lab
+  - ft_traits
+  - ft_symmetry
+  - ft_colour_name
+  - ft_spectra_to_lab
+- title: Colour checks and robustness
+  contents:
+  - ft_colour_check
+  - ft_white_balance
+  - ft_augment
+  - ft_augment_check
+  - ft_invariance
+- title: Decisions and reliability
+  contents:
+  - ft_filter
+  - ft_trait_info
+  - ft_reliable_traits
+  - ft_icc
+  - ft_repeatability
+- title: Summaries and plots
+  contents:
+  - ft_summarise
+  - ft_plot_outline
+  - ft_plot_symmetry
+  - ft_plot_colours
+  - ft_contact_sheet
+  - ft_plot_traits
+  - ft_plot_repeatability
+- title: Validation data
+  contents:
+  - ft_catalogue
+  - ft_validation
+  - ft_benchmark
+  - ft_reference
+- title: Package
+  contents:
+  - FlowerTrait-package

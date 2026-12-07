@@ -1,6 +1,6 @@
 # FlowerTrait 0.1.0
 
-* First release, built on the design of InsectTrait.
+* First release.
 * Photos from a single file, a folder, a folder of species sub-folders
   (`ft_read_folder()`, `ft_taxonomy()`), GBIF (`ft_gbif_photos()`) or the
   iNaturalist API (`ft_inat_photos()`), restricted by default to observations
