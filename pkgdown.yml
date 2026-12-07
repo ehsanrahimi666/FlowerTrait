@@ -1,0 +1,9 @@
+pandoc: 3.8.3
+pkgdown: 2.2.1
+pkgdown_sha: ~
+articles:
+  FlowerTrait: FlowerTrait.html
+last_built: 2026-12-07T20:36Z
+urls:
+  reference: https://ehsanrahimi666.github.io/FlowerTrait/reference
+  article: https://ehsanrahimi666.github.io/FlowerTrait/articles
